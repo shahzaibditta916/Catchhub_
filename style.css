@@ -1,0 +1,223 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: "poppins";
+    margin:0;
+    background:#fff;
+    overflow-x:hidden;
+    position:relative;
+}
+
+.bg{
+    position:fixed;
+    inset:0;
+    z-index:-1;
+    overflow:hidden;
+}
+
+.shape{
+    position:absolute;
+    border-radius:50%;
+    background:#f3f3f3;
+}
+
+/* Top Right */
+.shape1{
+    width:900px;
+    height:900px;
+    top:-500px;
+    right:-250px;
+}
+
+/* Middle Left */
+.shape2{
+    width:700px;
+    height:700px;
+    top:450px;
+    left:-450px;
+}
+
+/* Middle Right */
+.shape3{
+    width:850px;
+    height:850px;
+    top:900px;
+    right:-450px;
+}
+
+/* Bottom Left */
+.shape4{
+    width:900px;
+    height:900px;
+    bottom:-500px;
+    left:-300px;
+}
+.container{
+    width:100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items:center;
+    margin-bottom: 3rem;
+}
+
+.content1{
+       width:45%;
+    display: flex;
+    flex-direction: column;
+align-items:center;
+padding:2rem;
+animation: slideIn 2s ease;
+}
+@keyframes slideIn {
+    from{
+        transform: translateX(-1000px);
+    }
+    to{
+        transform: translateX(0px);
+    }
+    
+}
+@keyframes slide {
+    from{
+        transform: translateX(1000px);
+    }
+    to{
+        transform: translateX(0px);
+    }
+    
+}
+
+.catchhub{
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+.available{
+    display:flex;
+    gap:0.5rem;
+}
+
+.show{
+    font-size: 1.5rem;
+    text-align:center;
+}
+.para{
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+    text-align: center;
+    color: rgb(75, 74, 74);
+}
+.appStore{
+    width: 100%;
+    max-width: 200px;
+    cursor: pointer;
+}
+
+.topPic{
+    width: 100%;
+    max-width: 600px;
+}
+.channel{
+    font-size: 3rem;
+    text-align:center;
+    font-weight: 400;
+}
+.experessions{
+    text-align:center;
+    font-size:1.3rem;
+    color: rgb(75, 74, 74);
+}
+.cont2{
+    display:flex;
+    flex-direction:column;
+}
+.content2{
+    width: 45%;
+    animation: slide 2s ease;
+
+}
+
+.pic{
+    max-width: 100%;
+    width:500px;
+}
+.space{
+    margin-bottom: 3rem;
+}
+.vector{
+    max-width: 100%;
+    width: 600px;
+}
+.Gap{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    gap: 3rem;
+}
+.footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+.download{
+    font-size: 2rem;
+    text-align: center;
+    color: rgb(75, 74, 74);
+}
+.footImg{
+    display: flex;
+    gap: 1.5rem;
+}
+
+.store{
+    max-width: 100%;
+    width: 150px;
+    cursor: pointer;
+}
+.question{
+    font-size: 1.3rem;
+    text-align: center;
+    color: rgb(75, 74, 74);
+}
+.contact{
+    color: rgb(0, 179, 211);
+    text-decoration: none;
+}
+.peratude{
+    max-width: 100%;
+    width: 100px;
+}
+
+@media (max-width: 1326px) {
+    .content1{
+       width:100%;
+align-items:center;
+padding:2rem;
+}
+.content2{
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+}
+.channel{
+    font-size: 2rem;
+}
+.experessions{
+    font-size: 1.1rem;
+}
+.download{
+    font-size: 1.5rem;
+}
+.question{
+    font-size: 1.1rem;
+}
+
+}
+
